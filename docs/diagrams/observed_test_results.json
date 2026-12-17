@@ -1,0 +1,63 @@
+{
+  "health": {
+    "status": "ok",
+    "service": "Satellite Panel Digital Twin API",
+    "prototype_notice": "Software-only simulation prototype using synthetic telemetry.",
+    "ml_model_trained": true
+  },
+  "scenario_summary": [
+    {
+      "scenario": "abnormal_damage",
+      "readings": 11,
+      "avg_temp_c": 92.38,
+      "max_temp_c": 101.14,
+      "avg_vib_ms2": 9.44,
+      "max_vib_ms2": 12.03,
+      "avg_disp_mm": 1.5012,
+      "max_disp_mm": 1.74,
+      "anomalies": 11
+    },
+    {
+      "scenario": "high_temperature",
+      "readings": 11,
+      "avg_temp_c": 93.46,
+      "max_temp_c": 104.69,
+      "avg_vib_ms2": 1.3,
+      "max_vib_ms2": 1.66,
+      "avg_disp_mm": 0.6464,
+      "max_disp_mm": 0.7582,
+      "anomalies": 11
+    },
+    {
+      "scenario": "high_vibration",
+      "readings": 11,
+      "avg_temp_c": 33.78,
+      "max_temp_c": 35.68,
+      "avg_vib_ms2": 8.81,
+      "max_vib_ms2": 10.77,
+      "avg_disp_mm": 0.6687,
+      "max_disp_mm": 0.7836,
+      "anomalies": 11
+    },
+    {
+      "scenario": "normal",
+      "readings": 12,
+      "avg_temp_c": 33.12,
+      "max_temp_c": 36.02,
+      "avg_vib_ms2": 1.09,
+      "max_vib_ms2": 1.47,
+      "avg_disp_mm": 0.1444,
+      "max_disp_mm": 0.1653,
+      "anomalies": 0
+    }
+  ],
+  "alerts_count": 33,
+  "simulations_count": 5,
+  "dashboard_summary": {
+    "simulation_runs": 5,
+    "total_readings": 45,
+    "detected_anomalies": 33,
+    "active_scenario": "abnormal_damage",
+    "running": false
+  }
+}

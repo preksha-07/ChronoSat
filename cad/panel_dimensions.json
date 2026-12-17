@@ -1,0 +1,39 @@
+{
+  "panel_name": "Satellite Honeycomb Sandwich Panel (Al 6061-T6 / 5052 Core)",
+  "units": "mm",
+  "length_x_mm": 300.0,
+  "width_y_mm": 200.0,
+  "face_sheet_thickness_mm": 1.0,
+  "core_thickness_mm": 13.0,
+  "total_thickness_z_mm": 15.0,
+  "cad_visualization_cell_flat_to_flat_mm": 16.0,
+  "cad_visualization_wall_thickness_mm": 1.6,
+  "exploded_offset_mm": 22.0,
+  "components": [
+    {
+      "id": "top_face_sheet",
+      "name": "Top_Face_Sheet_6061_T6",
+      "material": "Aluminium 6061-T6",
+      "z_min_mm": 6.5,
+      "z_max_mm": 7.5
+    },
+    {
+      "id": "honeycomb_core",
+      "name": "Honeycomb_Core_5052",
+      "material": "Aluminium 5052-H39 Honeycomb (1/8-5052-0.001 engineering spec; 16 mm visual cell pitch in CAD mesh)",
+      "z_min_mm": -6.5,
+      "z_max_mm": 6.5
+    },
+    {
+      "id": "bottom_face_sheet",
+      "name": "Bottom_Face_Sheet_6061_T6",
+      "material": "Aluminium 6061-T6",
+      "z_min_mm": -7.5,
+      "z_max_mm": -6.5
+    }
+  ],
+  "notes": [
+    "CAD 3D visualization mesh uses a 16 mm hexagonal cell pitch and 1.6 mm cell wall so hexagonal geometry is crisp and lightweight in browser Three.js rendering.",
+    "Engineering mass and mechanical calculations use verified Hexcel 1/8-5052-0.001 effective core density (72.1 kg/m^3) and Al 6061-T6 face-sheet density (2700 kg/m^3)."
+  ]
+}
